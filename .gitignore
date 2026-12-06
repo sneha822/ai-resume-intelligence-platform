@@ -25,8 +25,8 @@ Thumbs.db.verifyenv/
 __pycache__/
 __pycache__/
 data/raw/*
-data/temp_uploads/*
-data/uploads/*
+**/temp_uploads/*
+**/uploads/*
 env/
 logs/
 logs/*
